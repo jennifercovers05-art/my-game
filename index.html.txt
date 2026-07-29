@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Project</title>
+</head>
+<body style="text-align: center; background: #111; color: #fff; padding-top: 50px;">
+    <h1>My AI Render Project</h1>
+    <img src="Prompt4.png" style="max-width: 80%; border-radius: 10px;" alt="Project Image">
+</body>
+</html
